@@ -1,0 +1,30 @@
+# Python
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Runtime/generated backend artifacts
+backend/data/airfoils.sqlite
+backend/data/airfoil_features.npz
+backend/data/airfoil_features.json
+backend/.pytest_cache/
+
+# Coverage and test outputs
+.coverage
+coverage/
+htmlcov/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
